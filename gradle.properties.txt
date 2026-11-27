@@ -1,0 +1,27 @@
+# Project-wide Gradle settings.
+# IDE (e.g. Android Studio) users:
+# Gradle settings configured through the IDE *will override*
+# any settings specified in this file.
+# For more details on how to configure your build environment visit
+# http://www.gradle.org/docs/current/userguide/build_environment.html
+# Specifies the JVM arguments used for the daemon process.
+# The setting is particularly useful for tweaking memory settings.
+
+# ── মেমরি বাড়ানো (Rust + Media3 + Compose-এর জন্য) ──
+org.gradle.jvmargs=-Xmx6144m -XX:MaxMetaspaceSize=1536m -XX:+HeapDumpOnOutOfMemoryError -Dfile.encoding=UTF-8
+
+# ── পারফরম্যান্স ──
+org.gradle.parallel=true
+org.gradle.daemon=true
+org.gradle.caching=true
+
+# ── Configuration Cache আপাতত বন্ধ (cargoBuild টাস্কের সাথে সমস্যা করে) ──
+# স্থিতিশীল হওয়ার পর আবার চালু করা যাবে
+org.gradle.configuration-cache=false
+
+# ── Kotlin ──
+kotlin.code.style=official
+
+# ── AndroidX (নিশ্চিত করুন এগুলো আছে) ──
+android.useAndroidX=true
+android.nonTransitiveRClass=true
